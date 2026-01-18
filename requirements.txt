@@ -1,0 +1,16 @@
+# Spotify Tools Integration Requirements
+
+# Core Spotify APIs
+spotapi>=1.2.7
+spotdl>=4.4.3
+spotipy>=2.23.0
+
+# Database support for spotapi
+pymongo>=4.16.0
+
+# Additional dependencies (auto-installed with above)
+# - beautifulsoup4
+# - requests
+# - yt-dlp
+# - mutagen
+# - ffmpeg (system package - install via: brew install ffmpeg)
